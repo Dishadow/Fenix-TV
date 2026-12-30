@@ -7,6 +7,8 @@ Fenix-TV es un cliente alternativo para servidores Jellyfin. Combina una interfa
 > Necesitas acceso a un servidor Jellyfin y una cuenta. FENIX-TV no incluye contenido ni suscripciones.
 
 ## Plataformas compatibles
+<img width="1080" height="2142" alt="Fenix-TV-Android" src="https://github.com/user-attachments/assets/77c163e4-104e-4db6-8265-b2da362a64dd" />
+<img width="1080" height="2327" alt="Fenix-TV-Android_2" src="https://github.com/user-attachments/assets/a8e541c6-54d5-4114-9986-0ad932a9a305" />
 
 | Plataforma | Dispositivos | Instalador |
 | --- | --- | --- |
