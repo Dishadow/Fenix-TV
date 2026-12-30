@@ -7,8 +7,13 @@ Fenix-TV es un cliente alternativo para servidores Jellyfin. Combina una interfa
 > Necesitas acceso a un servidor Jellyfin y una cuenta. FENIX-TV no incluye contenido ni suscripciones.
 
 ## Plataformas compatibles
-<img width="auto" height="300" alt="Fenix-TV-Android" src="https://github.com/user-attachments/assets/77c163e4-104e-4db6-8265-b2da362a64dd" />
-<img width="auto" height="300" alt="Fenix-TV-Android_2" src="https://github.com/user-attachments/assets/a8e541c6-54d5-4114-9986-0ad932a9a305" />
+<img width="auto" height="400" alt="Fenix-TV-Android" src="https://github.com/user-attachments/assets/77c163e4-104e-4db6-8265-b2da362a64dd" />
+<img width="auto" height="400" alt="Fenix-TV-Android_2" src="https://github.com/user-attachments/assets/a8e541c6-54d5-4114-9986-0ad932a9a305" />
+<img width="auto" height="400" alt="Fenix-TV-Android_3" src="https://github.com/user-attachments/assets/a9125f6c-1112-4723-bd3a-00866d292ec8" />
+<img width="auto" height="400" alt="Fenix-TV-Android_4" src="https://github.com/user-attachments/assets/a5fdcccb-fe31-48d4-ab92-20ca322103bb" />
+<img width="auto" height="400" alt="Fenix-TV-Android_5" src="https://github.com/user-attachments/assets/f0aee237-62cd-4d4d-9763-ec57be94a8cc" />
+<img width="auto" height="400" alt="Fenix-TV-Android_6" src="https://github.com/user-attachments/assets/f5eae316-b368-4b92-b88b-6af3cf0a449b" />
+
 
 | Plataforma | Dispositivos | Instalador |
 | --- | --- | --- |
